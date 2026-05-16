@@ -1,0 +1,19 @@
+Null pointer exception in login module|Object accessed before initialization|Initialize object before use
+
+Application crashes on submit button click|Unhandled exception in callback|Add exception handling and validate input
+
+Database connection timeout error|Database server not responding|Check DB server and increase timeout
+
+Memory leak during image processing|Allocated memory not released|Free unused memory and use smart pointers
+
+API returning HTTP 500 error|Internal server exception|Check server logs and request validation
+
+Segmentation fault in multithreaded application|Invalid memory access|Check pointer usage and memory boundaries
+
+Deadlock detected between worker threads|Threads waiting indefinitely for locks|Use proper lock ordering and timeout handling
+
+Race condition while updating shared data|Multiple threads modifying shared variable|Use mutex synchronization
+
+Stack overflow due to recursive calls|Infinite or deep recursion|Add recursion exit condition
+
+Crash caused by dangling pointer|Pointer referencing deleted memory|Set pointer to nullptr after delete
